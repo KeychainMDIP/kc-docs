@@ -21,15 +21,6 @@ const FeatureList = [
       </>
     ),
     link: '/docs/'
-  },
-  {
-    title: 'Downloads',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
-    description: (
-      <>
-      </> 
-    ),
-    link: 'https://ipfs.mdip.yourself.dev/ipfs/QmdVvipTLzT7enEW21i7hGmGX49BW6c8MibuovyurfKZnh/'
   }
 ];
 
